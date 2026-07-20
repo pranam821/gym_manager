@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206524026322",
+    "project_id": "gym-manager-app-a2100",
+    "storage_bucket": "gym-manager-app-a2100.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206524026322:android:e958552f246aab937c4c0b",
+        "android_client_info": {
+          "package_name": "com.pranam.gym_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaFktnX0p-bo3NwIKG9RQfxqHY_yip8N4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
